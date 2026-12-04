@@ -10,8 +10,9 @@
 
 ## Навыки
 
-###Администрирование  Windows Server, Hyper-V, PFsense, Zabbix 
-###Тестирование  Postman, DevTools, Git, чек-листы, баг-репорты 
+Администрирование  Windows Server, Hyper-V, PFsense, Zabbix 
+
+Тестирование  Postman, DevTools, Git, чек-листы, баг-репорты 
 
 ## Ссылки
 - [Мой GitHub](https://github.com/artyomkadcores-cloud)
